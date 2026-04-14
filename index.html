@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Publicidad Loop</title>
+
+<style>
+  body {
+    margin: 0;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .contenedor {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    overflow: hidden;
+  }
+
+  .elemento {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+
+  /* FONDOS */
+  .fondo1 {
+    animation: fadeIn 6s infinite;
+  }
+
+  .fondo2 {
+    animation: zoomIn 6s infinite;
+  }
+
+  /* TEXTO */
+  .texto1 {
+    animation: slideTop 6s infinite;
+    animation-delay: 0.5s;
+  }
+
+  .fuego {
+    animation: pop 6s infinite;
+    animation-delay: 1s;
+  }
+
+  /* PRODUCTO */
+  .hamburguesa {
+    animation: bounceIn 6s infinite;
+    animation-delay: 1.5s;
+  }
+
+  /* PRECIO */
+  .precio {
+    animation: pop 6s infinite;
+    animation-delay: 2s;
+  }
+
+  /* CTA */
+  .pidelo {
+    animation: slideBottom 6s infinite;
+    animation-delay: 2.5s;
+  }
+
+  /* TEXTO SECUNDARIO */
+  .texto3 {
+    animation: fadeIn 6s infinite;
+    animation-delay: 3s;
+  }
+
+  /* TELÉFONO */
+  .telefono {
+    animation: slideRight 6s infinite;
+    animation-delay: 3.5s;
+  }
+
+  /* ⭐ ESTRELLAS (ACTUALIZADO) */
+  .estrellas {
+    animation: blink 6s infinite;
+  }
+
+  /* LOGO */
+  .logo {
+    animation: fadeIn 6s infinite;
+    animation-delay: 4s;
+  }
+
+  /* ANIMACIONES */
+
+  @keyframes fadeIn {
+    0%, 70%, 100% { opacity: 0; }
+    10%, 60% { opacity: 1; }
+  }
+
+  @keyframes zoomIn {
+    0%, 100% { transform: scale(1.3); opacity: 0; }
+    10%, 60% { transform: scale(1); opacity: 1; }
+  }
+
+  @keyframes slideTop {
+    0%, 100% { transform: translateY(-100px); opacity: 0; }
+    10%, 60% { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes slideBottom {
+    0%, 100% { transform: translateY(100px); opacity: 0; }
+    10%, 60% { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes slideRight {
+    0%, 100% { transform: translateX(100px); opacity: 0; }
+    10%, 60% { transform: translateX(0); opacity: 1; }
+  }
+
+  @keyframes pop {
+    0%, 100% { transform: scale(0); opacity: 0; }
+    15%, 60% { transform: scale(1); opacity: 1; }
+  }
+
+  @keyframes bounceIn {
+    0%, 100% { transform: scale(0.5) translateY(200px); opacity: 0; }
+    20% { transform: scale(1.1) translateY(-20px); opacity: 1; }
+    30%, 60% { transform: scale(1) translateY(0); opacity: 1; }
+  }
+
+  /* ✨ NUEVA ANIMACIÓN ESTRELLAS */
+  @keyframes blink {
+    0%, 100% { opacity: 0; transform: scale(0.8); }
+
+    /* aparecen */
+    10% { opacity: 1; transform: scale(1); }
+
+    /* parpadeo */
+    15% { opacity: 0.3; }
+    20% { opacity: 1; }
+    25% { opacity: 0.5; }
+    30% { opacity: 1; }
+
+    /* visibles */
+    40%, 55% { opacity: 1; }
+
+    /* desaparecen */
+    70% { opacity: 0; transform: scale(0.8); }
+  }
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+  <img src="fondo1.svg" class="elemento fondo1">
+  <img src="fondo2.svg" class="elemento fondo2">
+
+  <img src="estrellas.svg" class="elemento estrellas">
+
+  <img src="texto1.svg" class="elemento texto1">
+  <img src="fuego.svg" class="elemento fuego">
+
+  <img src="hamburguesa.svg" class="elemento hamburguesa">
+  <img src="precio.svg" class="elemento precio">
+
+  <img src="pidelo.svg" class="elemento pidelo">
+  <img src="texto3.svg" class="elemento texto3">
+
+  <img src="telefono.svg" class="elemento telefono">
+  <img src="logo.svg" class="elemento logo">
+
+</div>
+
+</body>
+</html>
